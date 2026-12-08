@@ -7,6 +7,13 @@ workspace-wide view of each release.
 
 ## [Unreleased]
 
+## [0.6.1](https://github.com/markpmarton/shadi/compare/agntcy-shadi-cli-v0.6.0...agntcy-shadi-cli-v0.6.1) - 2026-12-08
+
+### Fixed
+
+- *(deps)* update patch and minor ([#698](https://github.com/markpmarton/shadi/pull/698))
+- *(shadictl)* enable the windows-sys Win32_System_IO feature WriteFile needs ([#703](https://github.com/markpmarton/shadi/pull/703))
+
 ## [0.6.0](https://github.com/agntcy/shadi/compare/agntcy-shadi-cli-v0.5.0...agntcy-shadi-cli-v0.6.0) - 2026-12-06
 
 ### Added

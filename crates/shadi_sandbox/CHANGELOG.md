@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.2](https://github.com/markpmarton/shadi/compare/agntcy-shadi-sandbox-v0.4.1...agntcy-shadi-sandbox-v0.4.2) - 2026-12-08
+
+### Fixed
+
+- *(deps)* update patch and minor ([#698](https://github.com/markpmarton/shadi/pull/698))
+
 ## [0.4.1](https://github.com/agntcy/shadi/compare/agntcy-shadi-sandbox-v0.4.0...agntcy-shadi-sandbox-v0.4.1) - 2026-12-03
 
 ### Other
